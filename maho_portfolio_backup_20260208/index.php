@@ -1,0 +1,1 @@
+<?php echo do_shortcode('[contact-form-7 id="99192a0" title="コンタクトフォーム 1"]'); ?>
